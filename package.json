@@ -1,13 +1,13 @@
 {
   "name": "dsh-boot-studio",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "lewisEnchantRelease": {
-    "version": "1.4.3",
-    "notes": "修复已知问题，提升系统稳定性"
+    "version": "1.4.4",
+    "notes": "更新 npm 包的作者联系邮箱。"
   },
   "lewisEnchantReleaseEn": {
-    "version": "1.4.3",
-    "notes": "Fix known issues and improve system stability."
+    "version": "1.4.4",
+    "notes": "Updated the author’s contact email in the npm package."
   },
   "description": "DSH LEWIS ENCHANTMENT · 附魔台｜开机动画：铺满当前窗口的完整开场、自定义视频与封面、启动检查更新和磨砂提示。",
   "type": "module",
@@ -34,7 +34,10 @@
     "THIRD_PARTY_NOTICES.md"
   ],
   "license": "BSD-3-Clause",
-  "author": "FerrariLewis",
+  "author": {
+    "name": "FerrariLewis",
+    "email": "lewiszhouyichen@gmail.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/FerrariLewis/open.git"
